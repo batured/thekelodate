@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chat — Thekelo</title>
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1><a href="/frontend/index.html">Thekelo</a></h1>
+    <nav>
+      <a href="/frontend/profile.html">Profile</a>
+      <a href="/frontend/matches.html">Matches</a>
+      <a id="logoutBtn2" href="#">Logout</a>
+    </nav>
+  </header>
+
+  <main class="chat-container">
+    <aside class="match-list">
+      <h3>Your matches</h3>
+      <ul id="matchesList"></ul>
+    </aside>
+    <section class="chat-window">
+      <div id="messages" class="messages"></div>
+      <form id="messageForm">
+        <input id="messageInput" autocomplete="off" placeholder="Type a message..." />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/assets/js/chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign up — Thekelo</title>
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+</head>
+<body>
+  <main class="auth">
+    <h2>Create an account</h2>
+    <form id="signupForm" enctype="multipart/form-data">
+      <label>Full name</label>
+      <input id="name" required />
+      <label>Email</label>
+      <input id="email" type="email" required />
+      <label>Password</label>
+      <input id="password" type="password" required />
+      <label>Gender</label>
+      <select id="gender">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+      </select>
+      <label>Date of Birth</label>
+      <input id="dob" type="date" />
+      <label>Bio</label>
+      <textarea id="bio"></textarea>
+      <label>Profile picture</label>
+      <input id="avatar" type="file" accept="image/*" />
+      <button class="btn" type="submit">Sign up</button>
+    </form>
+    <p>Already have an account? <a href="/frontend/login.html">Log in</a></p>
+  </main>
+
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>
